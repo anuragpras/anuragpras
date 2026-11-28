@@ -1,7 +1,7 @@
 <h1 align="center">Anurag Prasad</h1>
 
 <p align="center">
-  <b>Data Scientist &nbsp;·&nbsp; Business Analytics &nbsp;·&nbsp; Machine Learning &nbsp;·&nbsp; Growth & Marketing Optimization</b>
+  <b>Data Scientist II</b>
 </p>
 
 <p align="center">
@@ -34,15 +34,11 @@
 
 ## About
 
-I am a Data Scientist at **Infinyty Tech** (formerly Infinity Analytics Consulting) and am based in Bhopal, India. I hold a Bachelor's degree in Computer Science Engineering from Vellore Institute of Technology, Bhopal.
-
-My work spans across **data science, analytics, predictive modeling / machine learning, AI applications and integration, and experimentation (A/B testing)**, with a focus on customer behavior, product analytics, growth, marketing effectiveness and optimization, business planning, and financial modeling.
-
-I work closely with stakeholders across marketing, product, operations, and technical teams to analyze, build solutions, and support product, marketing, and business decisions. I have worked with companies including [Astroyogi](https://www.astroyogi.com), [TONA Activewear](https://www.tonaactive.com), [Agrim](https://agrim.app), [LetzRyd](https://letzryd.com), [Interviewer.AI](https://interviewer.ai), and [PeopleVerse](https://www.peopleverse.in).
+Data Scientist at [Infinity Tech](https://infinyty.tech/) (formerly Infinity Analytics Consulting), working with clients across e-commerce and D2C, HR tech, online consultation platforms, and mobility. My work spans predictive modeling, growth analytics, business intelligence, and A/B testing, with a focus on customer behavior, acquisition, retention, and revenue. I also lead product development to digitize and automate business workflows.
 
 | | |
 |---|---|
-| **Current Role** | Data Scientist, Infinyty Tech |
+| **Current Role** | Data Scientist II, Infinity Tech |
 | **Education** | B.Tech Computer Science, VIT Bhopal (2025) |
 | **Works In** | Tech, Growth, Product, Operations, Marketing |
 | **Open To** | Data Science and Analytics, Product, Consulting, and Management Roles |
@@ -51,18 +47,27 @@ I work closely with stakeholders across marketing, product, operations, and tech
 
 ## Experience
 
-**Data Scientist** — Infinyty Tech &nbsp;·&nbsp; Jun 2025 – Present
+### Data Scientist II · Infinity Tech
 
-- Built analytics and reporting systems for business and leadership teams to support decision-making across growth, product, and operations.
-- Developed **ML models for customer acquisition, retention, churn prediction, and monetization** across multiple client verticals.
-- Designed **marketing channel optimization and CRM targeting systems** using propensity scoring and incrementality analysis.
-- Automated ETL workflows, data pipelines, and business dashboards end-to-end.
+**Jul 2026 – Present**
 
-**Data Science Intern** — Infinyty Tech &nbsp;·&nbsp; Nov 2024 – May 2025
+- Led product design and development for a fleet management company, digitizing spreadsheet-based operations with approval workflows and OCR-assisted data entry.
+- Built data pipelines to automate weekly driver statements and developed dashboards for fleet operations and payments.
 
-- Delivered analytics and machine learning projects across multiple industry verticals.
-- Built dashboards, automated reports, and data workflows for business and product teams.
-- Contributed to **business intelligence infrastructure and A/B experimentation systems**.
+### Data Scientist · Infinity Analytics Consulting
+
+**Jun 2025 – Jun 2026**
+
+- Developed predictive models for churn, high-value user identification, recharge propensity, and first-purchase propensity.
+- Ran 10+ A/B tests and 20+ ML-driven CRM campaigns across SMS, WhatsApp, and RCS.
+- Built revenue forecasts, executive dashboards, and automated reporting for growth, product, and operations teams.
+
+### Data Science Intern · Infinity Analytics Consulting
+
+**Nov 2024 – May 2025**
+
+- Built customer lifetime value, first-recharge, and dormant-user reactivation models for Astroyogi. Used reactivation scores to target a WhatsApp campaign.
+- Analyzed signups, revenue, consultations, and customer cohorts to understand business performance.
 
 ---
 
