@@ -1,53 +1,30 @@
 <h1 align="center">Anurag Prasad</h1>
 
-<p align="center">
-  <b>Data Scientist II</b>
-</p>
+<p align="center"><strong>Data Scientist</strong></p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=anuragpras&color=6e40c9&style=flat-square" alt="Profile Views">
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/github/followers/anuragpras?label=Followers&style=flat-square" alt="Followers">
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/github/stars/anuragpras?label=Stars&style=flat-square" alt="Stars">
+  <a href="https://anu-raag.web.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/anuragpras/">LinkedIn</a> ·
+  <a href="mailto:ianuragprasad@gmail.com">Email</a>
 </p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/anuragpras/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
-  </a>
-  &nbsp;
-  <a href="https://github.com/anuragpras">
-     <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
-  </a>
-  &nbsp;
-  <a href="https://anu-raag.web.app/">
-     <img src="https://img.shields.io/badge/Portfolio-5C5CFF?style=flat-square&logoColor=white">
-  </a>
-  &nbsp;
-  <a href="mailto:ianuragprasad@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white">
-  </a>
-</p>
-
----
 
 ## About
 
 Data Scientist at [Infinity Tech](https://infinyty.tech/) (formerly Infinity Analytics Consulting), working with clients across e-commerce and D2C, HR tech, online consultation platforms, and mobility. My work spans predictive modeling, growth analytics, business intelligence, and A/B testing, with a focus on customer behavior, acquisition, retention, and revenue. I also lead product development to digitize and automate business workflows.
 
-| | |
-|---|---|
-| **Current Role** | Data Scientist II, Infinity Tech |
-| **Education** | B.Tech Computer Science, VIT Bhopal (2025) |
-| **Works In** | Tech, Growth, Product, Operations, Marketing |
-| **Open To** | Data Science and Analytics, Product, Consulting, and Management Roles |
+**Open to** Data Science and Analytics, Product, Consulting, and Management roles.
 
----
+## Featured Projects
+
+- **[Churn Prediction](https://github.com/anuragpras/churn-prediction)** — Predicts churn risk across 30-, 60-, and 90-day horizons.
+- **[Shopify Orders Sync](https://github.com/anuragpras/shopify-orders-sync)** — Automates order reporting by syncing Shopify data to Google Sheets.
+- **[E-commerce Performance Dashboard](https://github.com/anuragpras/ecommerce-dashboard)** — Tracks revenue, orders, conversion, and marketing performance by channel.
+
+[See more projects](#more-projects)
 
 ## Experience
 
-### Data Scientist II · Infinity Tech
+### Data Scientist · Infinity Tech
 
 **Jul 2026 – Present**
 
@@ -112,7 +89,7 @@ Data Scientist at [Infinity Tech](https://infinyty.tech/) (formerly Infinity Ana
 
 ---
 
-## Featured Projects
+## More Projects
 
 <table align="center">
   <tr>
@@ -121,19 +98,9 @@ Data Scientist at [Infinity Tech](https://infinyty.tech/) (formerly Infinity Ana
     <th align="left">Description</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/ecommerce-dashboard"><b>E-Commerce Performance Dashboard</b></a></td>
-    <td>Dashboard</td>
-    <td>Excel dashboard tracking revenue, CAC, ROAS, AOV, conversion rate, orders, traffic, and channel performance.</td>
-  </tr>
-  <tr>
     <td><a href="https://github.com/anuragpras/high-value-user-prediction"><b>High-Value User Propensity Model</b></a></td>
     <td>Predictive Modeling</td>
     <td>Predicts which newly acquired users are most likely to become high-value customers.</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/anuragpras/churn-prediction"><b>Churn Prediction Model</b></a></td>
-    <td>Predictive Modeling</td>
-    <td>Predicts churn risk across 30, 60, and 90-day horizons.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/anuragpras/first-purchase-prediction"><b>First Purchase Propensity Model</b></a></td>
@@ -149,11 +116,6 @@ Data Scientist at [Infinity Tech](https://infinyty.tech/) (formerly Infinity Ana
     <td><a href="https://github.com/anuragpras/future-recharge-prediction"><b>Future Recharge Prediction</b></a></td>
     <td>Predictive Modeling</td>
     <td>Forecasts future recharge behavior for retention and monetization campaigns.</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/anuragpras/shopify-orders-sync"><b>Shopify Orders → Google Sheets Automator</b></a></td>
-    <td>Automation</td>
-    <td>Shopify GraphQL pipeline syncing orders to Google Sheets with backfills, triggers, and rate-limit handling.</td>
   </tr>
   <tr>
     <td><a href="https://github.com/anuragpras/shopify-sessions-sync"><b>Shopify Sessions Automator</b></a></td>
