@@ -116,27 +116,27 @@ I work closely with stakeholders across marketing, product, operations, and tech
     <th align="left">Description</th>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/ecommerce-performance-dashboard-xlsx"><b>E-Commerce Performance Dashboard</b></a></td>
+    <td><a href="https://github.com/anuragpras/ecommerce-dashboard"><b>E-Commerce Performance Dashboard</b></a></td>
     <td>Dashboard</td>
     <td>Excel dashboard tracking revenue, CAC, ROAS, AOV, conversion rate, orders, traffic, and channel performance.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/High-Value-User-Propensity-Model"><b>High-Value User Propensity Model</b></a></td>
+    <td><a href="https://github.com/anuragpras/high-value-user-prediction"><b>High-Value User Propensity Model</b></a></td>
     <td>Predictive Modeling</td>
     <td>Predicts which newly acquired users are most likely to become high-value customers.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/Churn-Prediction-Model"><b>Churn Prediction Model</b></a></td>
+    <td><a href="https://github.com/anuragpras/churn-prediction"><b>Churn Prediction Model</b></a></td>
     <td>Predictive Modeling</td>
     <td>Predicts churn risk across 30, 60, and 90-day horizons.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/first-purchase-propensity-model"><b>First Purchase Propensity Model</b></a></td>
+    <td><a href="https://github.com/anuragpras/first-purchase-prediction"><b>First Purchase Propensity Model</b></a></td>
     <td>Predictive Modeling</td>
     <td>Scores users by likelihood of completing their first transaction.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/customer-recharge-prediction"><b>Customer Recharge Prediction</b></a></td>
+    <td><a href="https://github.com/anuragpras/first-recharge-prediction"><b>Customer Recharge Prediction</b></a></td>
     <td>Predictive Modeling</td>
     <td>Predicts recharge probability using feature engineering, propensity scoring, and decile analysis.</td>
   </tr>
@@ -146,32 +146,32 @@ I work closely with stakeholders across marketing, product, operations, and tech
     <td>Forecasts future recharge behavior for retention and monetization campaigns.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/Shopify-Orders-GSheets-Automator"><b>Shopify Orders → Google Sheets Automator</b></a></td>
+    <td><a href="https://github.com/anuragpras/shopify-orders-sync"><b>Shopify Orders → Google Sheets Automator</b></a></td>
     <td>Automation</td>
     <td>Shopify GraphQL pipeline syncing orders to Google Sheets with backfills, triggers, and rate-limit handling.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/Shopify-Sessions-Automator"><b>Shopify Sessions Automator</b></a></td>
+    <td><a href="https://github.com/anuragpras/shopify-sessions-sync"><b>Shopify Sessions Automator</b></a></td>
     <td>Automation</td>
     <td>ShopifyQL session ingestion system with attribution mapping, bot filtering, and aggregation logic.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/forecasting-hotel-booking-cancellations"><b>Hotel Booking Cancellation Forecasting</b></a></td>
+    <td><a href="https://github.com/anuragpras/hotel-cancellation-prediction"><b>Hotel Booking Cancellation Forecasting</b></a></td>
     <td>Predictive Modeling</td>
     <td>Predictive model for forecasting hotel booking cancellations.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/image-description-deep-learning"><b>Image Caption Generator</b></a></td>
+    <td><a href="https://github.com/anuragpras/image-captioning"><b>Image Caption Generator</b></a></td>
     <td>Deep Learning</td>
     <td>Image captioning model combining computer vision and NLP.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/amazon-india-sales-dashboard-tableau"><b>Amazon India Sales Dashboard</b></a></td>
+    <td><a href="https://github.com/anuragpras/amazon-india-sales-dashboard"><b>Amazon India Sales Dashboard</b></a></td>
     <td>BI Dashboard</td>
     <td>Tableau dashboard for analyzing sales, revenue, and profitability across categories.</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/anuragpras/Task-Manager-MERN"><b>Task Manager</b></a></td>
+    <td><a href="https://github.com/anuragpras/task-manager"><b>Task Manager</b></a></td>
     <td>Full Stack</td>
     <td>MERN stack task management application with authentication and CRUD operations.</td>
   </tr>
